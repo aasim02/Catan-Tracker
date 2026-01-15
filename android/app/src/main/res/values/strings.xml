@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Catan Tracker</string>
+    <string name="title_activity_main">Catan Tracker</string>
+    <string name="package_name">com.catantracker.app</string>
+    <string name="custom_url_scheme">com.catantracker.app</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "appId": "com.catantracker.app",
+  "appName": "Catan Tracker",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
